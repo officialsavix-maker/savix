@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Explore the modular architecture behind SAVIX: responsive interface, FastAPI backend, MySQL data and explainable intelligence." />
+<meta name="theme-color" content="#0a0e13" />
+<title>Technology — SAVIX</title>
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="SAVIX home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6 4 4 6-8"/><path d="M15 7h5v5"/></svg>
+      </span>
+      SAVIX
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="how-it-works.html">Platform</a></li>
+      <li><a href="search.html">Search</a></li>
+      <li><a href="smartprice.html">SmartPrice</a></li>
+          <li><a href="search.html">Browse products</a></li>
+      <li><a href="smartspend.html">SmartSpend</a></li>
+      <li><a href="vision.html">Vision</a></li>
+      <li><a href="basket.html">Basket</a></li>
+      <li><a href="company.html" aria-current="page">Company</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="company.html#faq" class="btn btn-ghost btn-sm">Questions</a>
+      <button class="btn btn-primary btn-sm" type="button" data-open-modal>Early access</button>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks" id="menuToggle"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg><span aria-current="page">Technology</span></nav>
+    <div class="page-hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Architecture</span>
+        <h1 style="margin-top:18px">A practical foundation for a serious product.</h1>
+        <p class="lead">SAVIX is built in clear layers, so the experience can start simple and grow into a dependable platform for real retailer data and intelligent assistance.</p>
+        <div class="page-hero-actions">
+          <a href="how-it-works.html" class="btn btn-primary">See the product flow</a>
+          <a href="company.html#roadmap" class="btn btn-ghost">View the roadmap</a>
+        </div>
+      </div>
+      <div class="panel reveal">
+        <div class="panel-head"><strong>System overview</strong><span>Modular by design</span></div>
+        <div class="compare-row highlight"><div class="cr-left"><span class="store-icon" style="background:var(--ink);color:var(--mint)">UI</span><div><div class="cr-name">Web interface</div><div class="cr-detail">Responsive, accessible, fast</div></div></div><div class="cr-right"><div class="cr-price">React</div><div class="cr-note">or Streamlit</div></div></div>
+        <div class="compare-row"><div class="cr-left"><span class="store-icon">API</span><div><div class="cr-name">Application layer</div><div class="cr-detail">Products, budgets, expenses</div></div></div><div class="cr-right"><div class="cr-price">FastAPI</div><div class="cr-note">Python</div></div></div>
+        <div class="compare-row"><div class="cr-left"><span class="store-icon">DB</span><div><div class="cr-name">Structured data</div><div class="cr-detail">Offers, users, plans, history</div></div></div><div class="cr-right"><div class="cr-price">MySQL</div><div class="cr-note">Relational</div></div></div>
+        <div class="compare-row"><div class="cr-left"><span class="store-icon">AI</span><div><div class="cr-name">Intelligence layer</div><div class="cr-detail">Matching, insights, assistance</div></div></div><div class="cr-right"><div class="cr-price">Modular</div><div class="cr-note">Explainable</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Layers</span><h2>Each layer has one clear job.</h2><p class="lead">Separation keeps the platform easier to test, easier to secure and easier to improve without destabilising the whole experience.</p></div>
+    <div class="card-grid">
+      <article class="card reveal"><div class="card-meta">01 / Experience</div><h3>Interface</h3><p>A responsive front end that works across screen sizes, with accessible navigation, clear states and no unnecessary motion.</p></article>
+      <article class="card reveal"><div class="card-meta">02 / Logic</div><h3>Backend</h3><p>Python and FastAPI provide focused endpoints for product search, offer comparison, budgets and expense tracking.</p></article>
+      <article class="card reveal"><div class="card-meta">03 / Storage</div><h3>Data</h3><p>MySQL holds structured records for product offers, budgets, expenses and the relationships between them.</p></article>
+    </div>
+    <div class="card-grid two mt-16">
+      <article class="card reveal"><div class="card-meta">04 / Intelligence</div><h3>Matching and analytics</h3><p>Product matching checks that offers refer to the same model and variant. Analytics adds spending context without overwhelming the user.</p></article>
+      <article class="card reveal"><div class="card-meta">05 / Assistance</div><h3>AI, with boundaries</h3><p>An assistant layer can explain comparisons and trade-offs. It does not invent prices, hide uncertainty or make purchases on your behalf.</p></article>
+    </div>
+    <div class="pill-row reveal" aria-label="Technology stack">
+      <span class="pill">Responsive UI</span><span class="pill">FastAPI</span><span class="pill">Python</span><span class="pill">MySQL</span><span class="pill">Product matching</span><span class="pill">Analytics</span><span class="pill">AI assistant</span><span class="pill">Secure by design</span>
+    </div>
+  </div>
+</section>
+
+<section class="section surface">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Engineering principles</span><h2>Built for trust, not just speed.</h2></div>
+    <div class="detail-list reveal">
+      <div class="detail-row"><div><h3>Explainable results</h3></div><p>Every comparison should make it clear why an offer was ranked or flagged. Matching decisions and total costs must be inspectable.</p></div>
+      <div class="detail-row"><div><h3>Graceful degradation</h3></div><p>If a retailer feed is unavailable, the interface shows the last-updated time and never presents stale information as current.</p></div>
+      <div class="detail-row"><div><h3>Secure defaults</h3></div><p>Authentication, least-privilege access and clear data boundaries are part of the foundation — not additions after launch.</p></div>
+      <div class="detail-row"><div><h3>Accessible by default</h3></div><p>Keyboard navigation, readable contrast, semantic structure and reduced-motion support are treated as product requirements.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">From prototype to product</span><h2>A path that does not require a rewrite.</h2></div>
+    <div class="steps">
+      <article class="step reveal"><div class="step-num">Phase 01</div><h3>Prove the flow</h3><p>Build the core screens and sample data. Validate that compare-to-budget is genuinely useful.</p></article>
+      <article class="step reveal"><div class="step-num">Phase 02</div><h3>Connect real data</h3><p>Bring in authorised retailer APIs or feeds and harden product matching against real listings.</p></article>
+      <article class="step reveal"><div class="step-num">Phase 03</div><h3>Refine and deploy</h3><p>Test with real users, improve the intelligence layer and launch with monitoring and support in place.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm"><div class="container"><div class="cta reveal"><div class="cta-inner">
+<span class="eyebrow">Early access</span><h2>A clear product, built on a clear foundation.</h2><p>Join early access and follow SAVIX from prototype to public preview.</p>
+<div class="cta-actions"><button class="btn btn-mint" type="button" data-open-modal>Join early access</button><a href="how-it-works.html" class="btn btn-light">See how it works</a></div>
+<small>Built for clearer comparisons and calmer spending.</small>
+</div></div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="SAVIX home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6 4 4 6-8"/><path d="M15 7h5v5"/></svg>
+          </span>
+          SAVIX
+        </a>
+        <p>Compare smart. Spend wise. One intelligent platform for product decisions and everyday money clarity.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="smartprice.html">SmartPrice</a></li>
+          <li><a href="smartspend.html">SmartSpend</a></li>
+          <li><a href="vision.html">Vision</a></li>
+          <li><a href="basket.html">Smart Basket</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="technology.html">Technology</a></li>
+          <li><a href="company.html#roadmap">Roadmap</a></li>
+          <li><a href="company.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get started</h4>
+        <ul>
+          <li><a href="#" data-open-modal>Early access</a></li>
+          <li><a href="how-it-works.html">Decision flow</a></li>
+          <li><a href="company.html">About SAVIX</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> SAVIX. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="company.html#faq">Privacy approach</a>
+        <a href="company.html#faq">Terms</a>
+        <a href="#">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="accessModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="Close dialog" data-close-modal>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <h3 id="modalTitle">Join early access</h3>
+    <p id="modalDesc">Leave your details and we will let you know when the next SAVIX preview is ready.</p>
+    <form id="accessForm" novalidate>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required /></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></div>
+      <button class="btn btn-primary" type="submit">Request early access</button>
+      <p class="form-note">This is a preview form. No data is transmitted or stored.</p>
+      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

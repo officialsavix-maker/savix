@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Build a bundle under one budget, see what fits and understand the trade-offs before you buy." />
+<meta name="theme-color" content="#0a0e13" />
+<title>Smart Basket — SAVIX</title>
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="SAVIX home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6 4 4 6-8"/><path d="M15 7h5v5"/></svg>
+      </span>
+      SAVIX
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="how-it-works.html">Platform</a></li>
+      <li><a href="search.html">Search</a></li>
+      <li><a href="smartprice.html">SmartPrice</a></li>
+          <li><a href="search.html">Browse products</a></li>
+      <li><a href="smartspend.html">SmartSpend</a></li>
+      <li><a href="vision.html">Vision</a></li>
+      <li><a href="basket.html" aria-current="page">Basket</a></li>
+      <li><a href="company.html">Company</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="company.html#faq" class="btn btn-ghost btn-sm">Questions</a>
+      <button class="btn btn-primary btn-sm" type="button" data-open-modal>Early access</button>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks" id="menuToggle"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg><span aria-current="page">Smart Basket</span></nav>
+    <div class="page-hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Budget-based planning</span>
+        <h1 style="margin-top:18px">Build a bundle under one budget.</h1>
+        <p class="lead">Enter a total budget and the products you need. SAVIX finds combinations that fit — so planning a purchase feels less like guesswork.</p>
+        <div class="page-hero-actions">
+          <button class="btn btn-primary" type="button" data-open-modal>Get early access</button>
+          <a href="smartspend.html" class="btn btn-ghost">See budget tracking</a>
+        </div>
+        <div class="page-hero-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>One ceiling, a clear list, and visible trade-offs.</div>
+      </div>
+      <div class="basket-card reveal" aria-label="Smart Basket preview">
+        <div class="basket-head"><strong>Your shopping plan</strong><span>Preview</span></div>
+        <div class="budget-field"><label>Total budget</label><div class="fake-input">Set your limit<span>Editable</span></div></div>
+        <div class="basket-items">
+          <div class="basket-item"><span class="b-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1a3 3 0 00-3 3v7a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v1a7 7 0 01-14 0v-1M12 18v4M8 22h8"/></svg></span><div><strong>Item one</strong><span>Add what you need</span></div><span style="color:var(--teal)">Included</span></div>
+          <div class="basket-item"><span class="b-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Item two</strong><span>Add what you need</span></div><span style="color:var(--teal)">Included</span></div>
+          <div class="basket-item"><span class="b-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7l-8-4-8 4v10l8 4 8-4z"/></svg></span><div><strong>Item three</strong><span>Add what you need</span></div><span style="color:var(--teal)">Included</span></div>
+        </div>
+        <div class="basket-total">
+          <div class="total-row"><span>Estimated total</span><span>Calculated from matches</span></div>
+          <div class="total-row"><span>Budget left</span><span>Shown automatically</span></div>
+          <div class="total-row strong"><span>Plan status</span><span style="color:var(--teal)">Within budget</span></div>
+          <div class="progress"><i></i></div>
+          <div class="progress-note"><span>Budget used</span><span>Room to adjust</span></div>
+          <div class="fits-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>All selected items fit your plan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">The idea</span><h2>One budget. A whole list. A workable plan.</h2><p class="lead">Most shopping lists have a ceiling. Smart Basket treats that ceiling as the starting point, not the surprise at checkout.</p></div>
+    <div class="card-grid">
+      <article class="card reveal"><div class="card-meta">01 / Set</div><h3>Enter your budget</h3><p>Start with the total you are willing to spend and add the products you need, one by one.</p></article>
+      <article class="card reveal"><div class="card-meta">02 / Match</div><h3>Find combinations</h3><p>SAVIX looks for product combinations that fit, using verified offers and total costs.</p></article>
+      <article class="card reveal"><div class="card-meta">03 / Adjust</div><h3>See the trade-offs</h3><p>Understand what fits, what is left, and where upgrading one item affects the rest.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section surface">
+  <div class="container">
+    <div class="split">
+      <div class="split-copy reveal"><span class="eyebrow">Built for real planning</span><h2>Useful whenever a list has a limit.</h2><p class="lead">Smart Basket is designed for the moments when several purchases need to fit inside one number — without losing sight of quality or preference.</p>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Setting up a new home or workspace.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Planning gifts for several people at once.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Restocking everyday essentials within a fixed amount.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Comparing a full setup against a single upgrade.</li>
+        </ul>
+      </div>
+      <div class="split-visual reveal">
+        <div class="panel">
+          <div class="panel-head"><strong>Trade-off view</strong><span>Smart Basket</span></div>
+          <div class="compare-row highlight"><div class="cr-left"><span class="store-icon" style="background:var(--teal);color:#fff">✓</span><div><div class="cr-name">Balanced combination</div><div class="cr-detail">All items included · within budget</div></div></div><div class="cr-right"><div class="cr-price">Best fit</div><div class="cr-note">Recommended</div></div></div>
+          <div class="compare-row"><div class="cr-left"><span class="store-icon">↑</span><div><div class="cr-name">Upgrade one item</div><div class="cr-detail">Higher specification · less room elsewhere</div></div></div><div class="cr-right"><div class="cr-price">Review</div><div class="cr-note" style="color:#b07b2a">Trade-off</div></div></div>
+          <div class="compare-row"><div class="cr-left"><span class="store-icon">↓</span><div><div class="cr-name">Value combination</div><div class="cr-detail">Lower cost · more budget remaining</div></div></div><div class="cr-right"><div class="cr-price">Compare</div><div class="cr-note" style="color:#8b959e">Alternative</div></div></div>
+          <div class="panel-footer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Every combination is based on verified offers and total costs.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Good to know</span><h2>Clear boundaries, better planning.</h2></div>
+    <div class="detail-list reveal">
+      <div class="detail-row"><div><h3>Budgets stay editable</h3></div><p>Change the total or the item list and the combination updates, so you can compare scenarios before committing.</p></div>
+      <div class="detail-row"><div><h3>Total cost, not headline price</h3></div><p>Delivery charges and visible discounts are included, because a bundle only fits if the real total fits.</p></div>
+      <div class="detail-row"><div><h3>You make the final choice</h3></div><p>Smart Basket suggests workable combinations. It does not buy anything or make the decision for you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm"><div class="container"><div class="cta reveal"><div class="cta-inner">
+<span class="eyebrow">Early access</span><h2>Plan the whole list, not just one price.</h2><p>Join early access and be among the first to try budget-based bundle planning.</p>
+<div class="cta-actions"><button class="btn btn-mint" type="button" data-open-modal>Join early access</button><a href="how-it-works.html" class="btn btn-light">See how it works</a></div>
+<small>Built for clearer comparisons and calmer spending.</small>
+</div></div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="SAVIX home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6 4 4 6-8"/><path d="M15 7h5v5"/></svg>
+          </span>
+          SAVIX
+        </a>
+        <p>Compare smart. Spend wise. One intelligent platform for product decisions and everyday money clarity.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="smartprice.html">SmartPrice</a></li>
+          <li><a href="smartspend.html">SmartSpend</a></li>
+          <li><a href="vision.html">Vision</a></li>
+          <li><a href="basket.html">Smart Basket</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="technology.html">Technology</a></li>
+          <li><a href="company.html#roadmap">Roadmap</a></li>
+          <li><a href="company.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get started</h4>
+        <ul>
+          <li><a href="#" data-open-modal>Early access</a></li>
+          <li><a href="how-it-works.html">Decision flow</a></li>
+          <li><a href="company.html">About SAVIX</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> SAVIX. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="company.html#faq">Privacy approach</a>
+        <a href="company.html#faq">Terms</a>
+        <a href="#">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="accessModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="Close dialog" data-close-modal>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <h3 id="modalTitle">Join early access</h3>
+    <p id="modalDesc">Leave your details and we will let you know when the next SAVIX preview is ready.</p>
+    <form id="accessForm" novalidate>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required /></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></div>
+      <button class="btn btn-primary" type="submit">Request early access</button>
+      <p class="form-note">This is a preview form. No data is transmitted or stored.</p>
+      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

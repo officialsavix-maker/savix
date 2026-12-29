@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Search a curated product catalogue with indicative prices, delivery costs, filters and side-by-side comparison." />
+<meta name="theme-color" content="#0a0e13" />
+<title>Search products — SAVIX</title>
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="SAVIX home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6 4 4 6-8"/><path d="M15 7h5v5"/></svg>
+      </span>
+      SAVIX
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="how-it-works.html">Platform</a></li>
+      <li><a href="search.html" aria-current="page">Search</a></li>
+      <li><a href="smartprice.html">SmartPrice</a></li>
+          <li><a href="search.html">Browse products</a></li>
+      <li><a href="smartspend.html">SmartSpend</a></li>
+      <li><a href="vision.html">Vision</a></li>
+      <li><a href="basket.html">Basket</a></li>
+      <li><a href="company.html">Company</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="company.html#faq" class="btn btn-ghost btn-sm">Questions</a>
+      <button class="btn btn-primary btn-sm" type="button" data-open-modal>Early access</button>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks" id="menuToggle"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="search-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg><span aria-current="page">Product search</span></nav>
+    <span class="eyebrow">SmartPrice catalogue</span>
+    <h1 style="margin-top:12px">Search a product. See the price. Decide with context.</h1>
+    <p class="lead">Browse a curated demo catalogue with indicative prices, delivery costs and side-by-side comparison. Search by product, category or feature.</p>
+    <form class="catalog-search" id="catalogForm" role="search" aria-label="Product search">
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input id="productSearch" type="search" placeholder="Search by product, category or feature…" autocomplete="off" aria-label="Search products" />
+      </div>
+      <button class="btn btn-primary" type="submit">Search</button>
+    </form>
+    <div class="popular-searches"><span>Try:</span>
+      <button type="button" data-search="headphones">headphones</button>
+      <button type="button" data-search="keyboard">keyboard</button>
+      <button type="button" data-search="home">home</button>
+      <button type="button" data-search="coffee">coffee</button>
+      <button type="button" data-search="travel">travel</button>
+    </div>
+    <div class="catalog-meta">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Verified-style product matching</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Indicative prices, clearly labelled</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v18M16 3v18M3 8h5M16 8h5"/></svg>Compare up to three products</span>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="catalog-toolbar">
+      <div class="results-count" id="resultCount" aria-live="polite">Loading products…</div>
+      <span class="api-badge" id="apiStatus">Connecting…</span>
+      <div class="sort-wrap">
+        <label for="sortSelect">Sort by</label>
+        <select id="sortSelect">
+          <option value="featured">Featured</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="catalog-layout">
+      <aside class="filter-panel" aria-label="Product filters">
+        <div class="filter-group">
+          <div class="filter-title">Category</div>
+          <div class="filter-list">
+            <button class="filter-chip" type="button" data-cat="All" aria-pressed="true"><span>0</span>All products</button>
+            <button class="filter-chip" type="button" data-cat="Audio" aria-pressed="false"><span>0</span>Audio</button>
+            <button class="filter-chip" type="button" data-cat="Workspace" aria-pressed="false"><span>0</span>Workspace</button>
+            <button class="filter-chip" type="button" data-cat="Home" aria-pressed="false"><span>0</span>Home</button>
+            <button class="filter-chip" type="button" data-cat="Kitchen" aria-pressed="false"><span>0</span>Kitchen</button>
+            <button class="filter-chip" type="button" data-cat="Lifestyle" aria-pressed="false"><span>0</span>Lifestyle</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <div class="price-filter-head"><strong>Maximum price</strong><span id="priceLabel">Any price</span></div>
+          <input id="priceRange" type="range" min="500" max="30000" step="500" value="30000" aria-label="Maximum price" />
+          <div class="range-labels"><span>₹500</span><span>₹30,000</span></div>
+        </div>
+        <button class="filter-reset" type="button" id="filterReset">Reset all filters</button>
+      </aside>
+
+      <div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state" id="emptyState">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6"/></svg>
+          <h3>No products match that search.</h3>
+          <p>Try a broader term, choose another category, or reset the filters.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="compare-tray" id="compareTray" role="region" aria-label="Selected products for comparison">
+  <div class="tray-items" id="trayItems"></div>
+  <div class="tray-actions">
+    <button class="tray-clear" type="button" id="clearCompare">Clear</button>
+    <button class="btn btn-mint" type="button" id="openCompare">Compare <span id="trayCount">0</span></button>
+  </div>
+</div>
+
+<button class="ai-fab" type="button" id="aiFab" aria-expanded="false" aria-controls="aiPanel">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
+  Ask SAVIX
+</button>
+
+<aside class="ai-panel" id="aiPanel" aria-label="SAVIX shopping assistant">
+  <div class="ai-head">
+    <div class="ai-head-left">
+      <span class="ai-avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></span>
+      <div><strong>SAVIX Assistant</strong><span>Grounded in the product catalogue</span></div>
+    </div>
+    <button class="ai-close" type="button" id="aiClose" aria-label="Close assistant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="ai-messages" id="aiMessages" aria-live="polite"></div>
+  <div class="ai-quick">
+    <button type="button" data-ai-prompt="Find headphones under 5000">Headphones under ₹5,000</button>
+    <button type="button" data-ai-prompt="Compare Aero NC Headphones and Pebble Bluetooth Speaker">Compare two products</button>
+    <button type="button" data-ai-prompt="Show me home products under 10000">Home under ₹10,000</button>
+  </div>
+  <form class="ai-form" id="aiForm">
+    <input id="aiInput" type="text" placeholder="Ask about a product or budget…" autocomplete="off" aria-label="Message the SAVIX assistant" />
+    <button class="ai-send" type="submit" id="aiSend" aria-label="Send message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></button>
+  </form>
+</aside>
+
+<div class="sheet-backdrop" id="productSheet" role="dialog" aria-modal="true" aria-labelledby="productSheetTitle">
+  <div class="sheet">
+    <button class="sheet-close" type="button" aria-label="Close product details" data-close-sheet><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    <div id="productSheetBody"></div>
+  </div>
+</div>
+
+<div class="sheet-backdrop" id="compareSheet" role="dialog" aria-modal="true" aria-labelledby="compareSheetTitle">
+  <div class="sheet">
+    <button class="sheet-close" type="button" aria-label="Close comparison" data-close-sheet><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    <div id="compareSheetBody"></div>
+  </div>
+</div>
+
+<div class="toast-note" id="catalogToast" role="status" aria-live="polite"></div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="SAVIX home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6 4 4 6-8"/><path d="M15 7h5v5"/></svg>
+          </span>
+          SAVIX
+        </a>
+        <p>Compare smart. Spend wise. One intelligent platform for product decisions and everyday money clarity.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="smartprice.html">SmartPrice</a></li>
+          <li><a href="smartspend.html">SmartSpend</a></li>
+          <li><a href="vision.html">Vision</a></li>
+          <li><a href="basket.html">Smart Basket</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="technology.html">Technology</a></li>
+          <li><a href="company.html#roadmap">Roadmap</a></li>
+          <li><a href="company.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get started</h4>
+        <ul>
+          <li><a href="#" data-open-modal>Early access</a></li>
+          <li><a href="how-it-works.html">Decision flow</a></li>
+          <li><a href="company.html">About SAVIX</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> SAVIX. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="company.html#faq">Privacy approach</a>
+        <a href="company.html#faq">Terms</a>
+        <a href="#">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="accessModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="Close dialog" data-close-modal>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <h3 id="modalTitle">Join early access</h3>
+    <p id="modalDesc">Leave your details and we will let you know when the next SAVIX preview is ready.</p>
+    <form id="accessForm" novalidate>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required /></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></div>
+      <button class="btn btn-primary" type="submit">Request early access</button>
+      <p class="form-note">This is a preview form. No data is transmitted or stored.</p>
+      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
